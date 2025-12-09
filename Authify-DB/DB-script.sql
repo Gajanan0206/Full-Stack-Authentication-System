@@ -1,0 +1,1 @@
+SELECT * FROM authify_app.tbl_users;
